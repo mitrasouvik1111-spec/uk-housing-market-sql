@@ -1,0 +1,97 @@
+{
+  "data_quality": {
+    "raw_rows": 2799344.0,
+    "deleted_records": 0.0,
+    "category_b_sales": 494413.0,
+    "other_property_type": 159687.0,
+    "duplicate_ids": 0.0,
+    "clean_rows": 2304835.0,
+    "pct_kept": 82.3
+  },
+  "stamp_duty_yoy": {
+    "Mar 2025": {
+      "1. under \u00a3125k": 8.5,
+      "2. \u00a3125k-\u00a3250k": 71.1,
+      "3. \u00a3250k-\u00a3425k": 135.9,
+      "4. \u00a3425k+": 169.7
+    },
+    "Apr 2025": {
+      "1. under \u00a3125k": -19.4,
+      "2. \u00a3125k-\u00a3250k": -23.9,
+      "3. \u00a3250k-\u00a3425k": -39.1,
+      "4. \u00a3425k+": -47.9
+    }
+  },
+  "total_yoy_Mar_2025": 111.8,
+  "total_yoy_Apr_2025": -34.7,
+  "heaping_ratio_upto_vs_next": {
+    "\u00a3200k": 1.59,
+    "\u00a3250k": 1.79,
+    "\u00a3300k": 2.0,
+    "\u00a3400k": 2.19,
+    "\u00a3425k": 1.39,
+    "\u00a3500k": 3.42
+  },
+  "round_price_share": 0.667,
+  "new_build_premium_pct": {
+    "Detached": 4.4,
+    "Flat": 48.3,
+    "Semi": 14.8,
+    "Terraced": 31.0
+  },
+  "type_yoy_latest": {
+    "London | Detached": 1.1,
+    "London | Flat": -1.1,
+    "London | Semi-detached": 1.6,
+    "London | Terraced": 0.4,
+    "Rest of England & Wales | Detached": 1.8,
+    "Rest of England & Wales | Flat": -0.3,
+    "Rest of England & Wales | Semi-detached": 2.3,
+    "Rest of England & Wales | Terraced": 3.5
+  },
+  "districts_ranked": 316,
+  "top_districts": [
+    [
+      "BLAENAU GWENT",
+      10.7
+    ],
+    [
+      "SALFORD",
+      10.3
+    ],
+    [
+      "LIVERPOOL",
+      8.5
+    ],
+    [
+      "BLACKBURN WITH DARWEN",
+      8.2
+    ],
+    [
+      "OLDHAM",
+      7.5
+    ]
+  ],
+  "bottom_districts": [
+    [
+      "EALING",
+      -3.7
+    ],
+    [
+      "CITY OF WESTMINSTER",
+      -4.1
+    ],
+    [
+      "ISLINGTON",
+      -4.8
+    ],
+    [
+      "CEREDIGION",
+      -5.1
+    ],
+    [
+      "HAMMERSMITH AND FULHAM",
+      -6.7
+    ]
+  ]
+}
